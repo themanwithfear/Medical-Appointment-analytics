@@ -1,0 +1,54 @@
+{
+  "name": "Medical Analytics - Midnight Teal",
+  "dataColors": [
+    "#20C4B5",
+    "#F46B6B",
+    "#4F8DF7",
+    "#F6B94A",
+    "#9B8AFB",
+    "#55B6D9",
+    "#8BCB88",
+    "#E58BC5"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#172B4D",
+  "tableAccent": "#20C4B5",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": {
+              "solid": {
+                "color": "#172B4D"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E5EAF2"
+              }
+            },
+            "radius": 10
+          }
+        ]
+      }
+    }
+  }
+}
